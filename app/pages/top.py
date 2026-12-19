@@ -419,13 +419,3 @@ else: # ログイン時
     st.space(size="small")
 
 st.space(size="medium")
-@st.dialog("実験報告書チェックリスト", width="large")
-def pdf():
-    st.pdf("./app/pages/files/checklist.pdf", height=600)
-st.markdown("""
-            ### リンク一覧
-            * [訓練データリンク](https://chibakoudai-my.sharepoint.com/:x:/r/personal/k24g2040_chibatech_ac_jp/Documents/new_test_data.xlsx?d=w46be6f80755a4cdabc9236be8cee986a&csf=1&web=1&e=6tXcWk)
-            * [Google Colaboratory](https://colab.research.google.com/drive/1R84B1Ri8HIS4DRKvQN0En4zuAnRfrgQU?usp=sharing)
-            """)
-if st.button("実験報告書チェックリスト"):
-    pdf()
